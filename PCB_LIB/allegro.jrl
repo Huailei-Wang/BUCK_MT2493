@@ -1,0 +1,18 @@
+\t (00:00:01) allegro 17.2 S083 Windows SPB 64-bit Edition
+\t (00:00:01)     Journal start - Mon Aug 31 08:20:15 2026
+\t (00:00:01)         Host=°®ÔÚÐÂ¸èÄê User=27459 Pid=20948 CPUs=16
+\t (00:00:01) CmdLine= D:\Cadence\SPB_17.2\tools\bin\allegro.exe
+\t (00:00:01) 
+   (00:00:01) Loading axlcore.cxt 
+\t (00:00:04) Opening existing design...
+\i (00:00:04) QtSignal SPBFoldDockArea FoldAreaTabWidget currentChanged CONNECTOR_2P
+\d (00:00:04) Design opened: E:/desktop/Cadence_study/BUCK/PCB_LIB/CONNECTOR_2P.dra
+\i (00:00:04) trapsize 992
+\i (00:00:04) trapsize 1023
+\i (00:00:04) trapsize 992
+\i (00:00:04) trapsize 976
+\i (00:00:04) trapsize 976
+\i (00:00:05) generaledit 
+\i (00:00:08) new 
+\i (00:00:26) newdrawfillin "BUCK.brd" "Board"
+\t (00:00:26)     Journal end - Mon Aug 31 08:20:40 2026

@@ -1,0 +1,52 @@
+(---------------------------------------------------------------------)
+(                                                                     )
+(    Refresh Padstack                                                 )
+(                                                                     )
+(    Drawing          : r0402.dra                                     )
+(    Software Version : 17.2S083                                      )
+(    Date/Time        : Mon Aug 31 07:30:20 2026                      )
+(                                                                     )
+(---------------------------------------------------------------------)
+
+
+Mon Aug 31 07:30:20 2026				Page     1
+
+
+------ Pad Stack Refresh Options ------
+
+Input design  = 'E:/desktop/Cadence_study/BUCK/PCB_LIB/r0402.dra'
+Output design = ''
+Reset symbol text and size locations   = 'NO'
+
+
+------ Library Paths ------
+PSMPATH =  . 
+           symbols 
+           .. 
+           ../symbols 
+           d:/cadence/spb_17.2/share/local/pcb/symbols 
+           d:/cadence/spb_17.2/share/pcb/pcb_lib/symbols 
+           d:/cadence/spb_17.2/share/pcb/allegrolib/symbols 
+           D:\Desktop\BUCK\PCB_lib 
+
+PADPATH =  . 
+           symbols 
+           .. 
+           ../symbols 
+           d:/cadence/spb_17.2/share/local/pcb/padstacks 
+           d:/cadence/spb_17.2/share/pcb/pcb_lib/symbols 
+           d:/cadence/spb_17.2/share/pcb/allegrolib/symbols 
+           D:\Desktop\BUCK\PCB_lib 
+
+
+------ Pad Stack Refresh Messages ------
+
+'VIA'  pad stack refresh starting.
+
+     'VIA'  pad stack refreshed successfully.
+     
+'SMD20_20'  pad stack refresh starting.
+
+     'SMD20_20'  pad stack refreshed successfully.
+     
+Completed refreshing all pad stacks successfully.

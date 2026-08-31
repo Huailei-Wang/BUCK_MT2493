@@ -1,0 +1,24 @@
+(---------------------------------------------------------------------)
+(                                                                     )
+(    CREATE SYMBOL                                                    )
+(                                                                     )
+(    Drawing          : r0402.dra                                     )
+(    Software Version : 17.2S083                                      )
+(    Date/Time        : Mon Aug 31 07:27:42 2026                      )
+(                                                                     )
+(---------------------------------------------------------------------)
+
+
+Create Symbol of type: PACKAGE
+    Directory = E:/desktop/Cadence_study/BUCK/PCB_LIB
+    Name      = r0402.psm
+    User      = 27459
+    Machine   = °®ÔÚÐÂ¸èÄê
+
+
+Create symbol started.
+ 
+ ERROR(SPMHCS-1): Symbol is missing a refdes. 
+
+ERROR(SPMHA1-291): Create symbol has been aborted.
+
