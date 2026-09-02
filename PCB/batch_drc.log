@@ -4,7 +4,7 @@
 (                                                                     )
 (    Drawing          : BUCK.brd                                      )
 (    Software Version : 17.2S083                                      )
-(    Date/Time        : Mon Aug 31 08:21:04 2026                      )
+(    Date/Time        : Wed Sep 02 20:43:48 2026                      )
 (                                                                     )
 (---------------------------------------------------------------------)
 
@@ -20,7 +20,7 @@
  ========= check standalone text              0:00:00
  ========= check standalone rectangles        0:00:00
 
- ..... Total number of DRC errors  0
+ ..... Total number of DRC errors  1
 
  ..... DRC update completed, total CPU time   0:00:00
  *************************************************************************

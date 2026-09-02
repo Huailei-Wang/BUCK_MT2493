@@ -1,0 +1,8 @@
+\t (00:00:00) padstack_editor 17.2 S083 Windows SPB 64-bit Edition
+\t (00:00:00)     Journal start - Wed Sep 02 20:28:46 2026
+\t (00:00:00)         Host=°®ÔÚÐÂ¸èÄê User=27459 Pid=15592 CPUs=16
+\t (00:00:00) CmdLine= padstack_editor -mpssession 27459 -file C:/Users/27459/AppData/Local/Temp/#Taaaarl29548.tmp -pname VIA-1 -data C:/Users/27459/AppData/Local/Temp/#Taaaarn29548.tmp
+\t (00:00:00) 
+\d (00:00:09) QtSignal GuidedTabsParent GuidedTabs currentChanged "Mask Layers"
+\d (00:00:13) QtSignal GuidedTabsParent GuidedTabs currentChanged "Design Layers"
+\t (00:00:22)     Journal end - Wed Sep 02 20:29:08 2026

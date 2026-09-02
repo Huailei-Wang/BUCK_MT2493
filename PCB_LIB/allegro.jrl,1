@@ -1,1023 +1,139 @@
-\t (00:00:01) allegro 17.2 S083 Windows SPB 64-bit Edition
-\t (00:00:01)     Journal start - Mon Aug 31 08:01:09 2026
-\t (00:00:01)         Host=爱在新歌年 User=27459 Pid=1952 CPUs=16
-\t (00:00:01) CmdLine= D:\Cadence\SPB_17.2\tools\bin\allegro.exe
-\t (00:00:01) 
-   (00:00:01) Loading axlcore.cxt 
-\t (00:00:04) Opening existing design...
-\i (00:00:04) QtSignal SPBFoldDockArea FoldAreaTabWidget currentChanged SOT23-6
-\d (00:00:04) Design opened: E:/desktop/Cadence_study/BUCK/PCB_LIB/SOT23-6.dra
-\i (00:00:04) trapsize 20
-\i (00:00:04) trapsize 19
-\i (00:00:05) trapsize 19
-\i (00:00:05) generaledit 
-\i (00:00:13) new 
-\i (00:00:29) newdrawfillin "CONNECTOR_2P.dra" "Package Symbol"
-\t (00:00:29) Starting new design...
-\i (00:00:29) trapsize 1230
-\i (00:00:29) trapsize 1230
-\i (00:00:29) generaledit 
-\i (00:02:31) prmed 
-\i (00:02:32) setwindow form.prmedit
-\i (00:02:32) FORM prmedit design  
-\i (00:02:36) FORM prmedit units Millimeter 
-   (00:02:36) Accuracy or unit changes can cause design round-off issues. DRCs and physical changes should be checked.
-\i (00:02:37) fillin confirm
-\e (00:02:37) Change may cause round-off; run dbcheck.
-\i (00:02:49) FORM prmedit done  
-\w (00:02:49) WARNING(SPMHUT-48): Scaled value has been rounded off.
-\i (00:02:49) setwindow pcb
-\i (00:02:49) trapsize 31245
-\t (00:02:49) Performing DRC...
-\t (00:02:49) No DRC errors detected.
-\i (00:02:49) trapsize 32861
-\i (00:02:49) trapsize 34655
-\i (00:02:49) trapsize 32861
-\i (00:02:49) trapsize 31245
-\i (00:02:50) generaledit 
-\i (00:02:54) prepopup 371.8104 194.9661
-\i (00:02:56) pop dyn_option_select 'Quick Utilities@:@Grids...' 
-\i (00:02:56) define grid 
-\t (00:02:56) Spacing fields allow simple equations to aid calculations; prefix with =
-\i (00:02:57) setwindow form.grid
-\i (00:02:57) FORM grid done  
-\i (00:03:02) setwindow pcb
-\i (00:03:02) define grid 
-\t (00:03:02) Spacing fields allow simple equations to aid calculations; prefix with =
-\i (00:03:08) setwindow form.grid
-\i (00:03:08) FORM grid non_etch non_etch_x_grids 0.1 
-\i (00:03:12) FORM grid non_etch non_etch_y_grids 0.1 
-\i (00:03:14) FORM grid all_etch all_etch_x_grids 0.1 
-\i (00:03:16) FORM grid all_etch all_etch_y_grids 0.1 
-\i (00:03:17) FORM grid all_etch all_etch_x_offset 0.0000 
-\i (00:03:18) FORM grid all_etch all_etch_y_offset 0.0000 
-\i (00:03:18) FORM grid done  
-\i (00:03:20) setwindow pcb
-\i (00:03:20) grid toggle 
-\t (00:03:20) Grids are drawn 3.2000, 3.2000 apart for enhanced viewing.
-\i (00:03:20) generaledit 
-\i (00:03:21) grid toggle 
-\i (00:03:21) generaledit 
-\i (00:03:35) add pin 
-\i (00:03:37) setwindow form.mini
-\i (00:03:37) FORM mini pad_browse  
-\t (00:03:57) No valid name selected.
-\i (00:04:00) fillin "P23c12"
-\t (00:04:00) Using 'P23C12.pad'.
-\i (00:04:09) FORM mini y_count 2 
-\i (00:04:13) FORM mini y_spacing 5.0000 
-\i (00:04:15) setwindow pcb
-\i (00:04:15) pick grid 473.6677 288.0750
-\t (00:04:15) last pick:  473.7000 288.1000
-\t (00:04:15) Using 'P23C12.pad'.
-\i (00:04:16) zoom in 1 
-\i (00:04:16) setwindow pcb
-\i (00:04:16) zoom in 481.7913 292.4492
-\i (00:04:16) trapsize 15622
-\i (00:04:17) zoom in 1 
-\i (00:04:17) setwindow pcb
-\i (00:04:17) zoom in 401.8604 292.4492
-\i (00:04:17) trapsize 7811
-\i (00:04:17) zoom in 1 
-\i (00:04:17) setwindow pcb
-\i (00:04:17) zoom in 401.8605 292.4492
-\i (00:04:17) trapsize 3906
-\i (00:04:18) zoom out 1 
-\i (00:04:18) setwindow pcb
-\i (00:04:18) zoom out 418.7326 290.5746
-\i (00:04:18) trapsize 7811
-\i (00:04:18) zoom out 1 
-\i (00:04:18) setwindow pcb
-\i (00:04:18) zoom out 422.4820 291.1995
-\i (00:04:18) trapsize 15622
-\i (00:04:20) zoom in 1 
-\i (00:04:20) setwindow pcb
-\i (00:04:20) zoom in 476.5350 286.5128
-\i (00:04:20) trapsize 7811
-\i (00:04:20) zoom in 1 
-\i (00:04:20) setwindow pcb
-\i (00:04:20) zoom in 476.5350 286.5128
-\i (00:04:20) trapsize 3906
-\i (00:04:20) zoom in 1 
-\i (00:04:20) setwindow pcb
-\i (00:04:20) zoom in 475.6758 286.3566
-\i (00:04:20) trapsize 1953
-\i (00:04:20) zoom in 1 
-\i (00:04:20) setwindow pcb
-\i (00:04:20) zoom in 475.6758 286.3566
-\i (00:04:20) trapsize 976
-\i (00:04:22) roam start
-\i (00:04:22) roam x 16
-\i (00:04:22) roam x 16
-\i (00:04:22) roam x 16
-\i (00:04:22) roam x 32
-\i (00:04:22) roam x 16
-\i (00:04:22) roam x 48
-\i (00:04:22) roam y -16
-\i (00:04:22) roam x 128
-\i (00:04:23) roam x 48
-\i (00:04:23) roam x 32
-\i (00:04:23) roam x 32
-\i (00:04:23) roam y -16
-\i (00:04:23) roam x 32
-\i (00:04:23) roam x -16
-\i (00:04:23) roam x -80
-\i (00:04:23) roam x -48
-\i (00:04:23) roam y 16
-\i (00:04:23) roam x -16
-\i (00:04:23) roam x -16
-\i (00:04:23) roam x -16
-\i (00:04:23) roam end
-\i (00:04:26) done 
-\t (00:04:26) Exiting from Add Pin.
-\i (00:04:26) generaledit 
-\i (00:04:46) prmed 
-\i (00:04:49) setwindow form.prmedit
-\i (00:04:49) FORM prmedit display  
-\i (00:04:57) FORM prmedit display_plated_holes YES 
-\i (00:04:58) FORM prmedit display_backdrill_holes YES 
-\i (00:04:59) FORM prmedit display_non_plated_holes YES 
-\i (00:05:00) FORM prmedit done  
-\i (00:05:00) setwindow pcb
-\i (00:05:00) generaledit 
-\i (00:05:01) pick grid 471.7929 285.3020
-\t (00:05:01) last pick:  471.8000 285.3000
-\i (00:05:38) add line 
-\i (00:05:45) setwindow form.mini
-\i (00:05:45) FORM mini line_width 0.1000 
-\i (00:05:46) FORM mini lock_direction 90 
-\i (00:05:47) setwindow pcb
-\i (00:05:47) pick grid 463.6693 280.8301
-\t (00:05:47) last pick:  463.7000 280.8000
-\e (00:05:49) Command not found: place manual
-\i (00:05:55) ipick 7.5 
-\t (00:05:55) last pick:  471.2000 280.8000
-\i (00:06:07) ipick 0 10 
-\t (00:06:07) last pick:  471.2000 290.8000
-\i (00:06:12) ipick -7.5 
-\t (00:06:12) last pick:  463.7000 290.8000
-\i (00:06:14) ipick 0 -10 
-\t (00:06:14) last pick:  463.7000 280.8000
-\i (00:06:16) done 
-\i (00:06:16) generaledit 
-\i (00:06:18) pick grid 469.3324 283.5054
-\t (00:06:18) last pick:  469.3000 283.5000
-\i (00:06:48) drag_start grid 462.8687 291.2384
-\i (00:06:49) drag_stop 471.8906 278.8773
-\i (00:06:50) move 
-\i (00:06:53) pick grid 463.6889 281.4550
-\t (00:06:53) last pick:  463.7000 281.5000
-\t (00:06:53) Element has no origin, using pick.
-\t (00:06:53) Element has no origin, using pick.
-\t (00:06:53) Element has no origin, using pick.
-\t (00:06:53) Element has no origin, using pick.
-\t (00:06:53) Pick new location for the element(s).
-\i (00:06:54) zoom in 1 
-\i (00:06:54) setwindow pcb
-\i (00:06:54) zoom in 473.8629 283.1539
-\i (00:06:54) trapsize 488
-\i (00:06:54) zoom in 1 
-\i (00:06:54) setwindow pcb
-\i (00:06:54) zoom in 473.8434 283.1735
-\i (00:06:54) trapsize 244
-\i (00:06:54) zoom in 1 
-\i (00:06:54) setwindow pcb
-\i (00:06:54) zoom in 473.8043 283.2028
-\i (00:06:54) trapsize 122
-\i (00:06:55) prepopup 473.6432 283.7130
-\i (00:06:58) pop dyn_option_select 'Snap pick to@:@Pin' 
-\t (00:06:58) last pick:  473.7000 283.1000
-\i (00:06:58) generaledit 
-\i (00:06:59) zoom out 1 
-\i (00:06:59) setwindow pcb
-\i (00:06:59) zoom out 473.6432 283.7813
-\i (00:06:59) trapsize 244
-\i (00:06:59) zoom out 1 
-\i (00:06:59) setwindow pcb
-\i (00:06:59) zoom out 473.6236 283.7715
-\i (00:06:59) trapsize 488
-\i (00:06:59) zoom out 1 
-\i (00:06:59) setwindow pcb
-\i (00:06:59) zoom out 473.4870 283.7521
-\i (00:06:59) trapsize 976
-\i (00:07:00) zoom in 1 
-\i (00:07:00) setwindow pcb
-\i (00:07:00) zoom in 475.4007 283.5568
-\i (00:07:00) trapsize 488
-\i (00:07:00) zoom in 1 
-\i (00:07:00) setwindow pcb
-\i (00:07:00) zoom in 475.4008 283.5569
-\i (00:07:00) trapsize 244
-\i (00:07:02) prepopup 473.6970 284.4454
-\i (00:07:06) pick grid 472.9159 284.3282
-\t (00:07:06) last pick:  472.9000 284.3000
-\i (00:07:07) zoom out 1 
-\i (00:07:07) setwindow pcb
-\i (00:07:07) zoom out 473.8044 284.2403
-\i (00:07:07) trapsize 488
-\i (00:07:07) zoom out 1 
-\i (00:07:07) setwindow pcb
-\i (00:07:07) zoom out 473.8240 284.2697
-\i (00:07:07) trapsize 976
-\i (00:07:07) zoom out 1 
-\i (00:07:07) setwindow pcb
-\i (00:07:07) zoom out 473.8826 284.3478
-\i (00:07:07) trapsize 1953
-\i (00:07:08) roam start
-\i (00:07:08) roam end
-\i (00:07:09) roam start
-\i (00:07:10) roam y -48
-\i (00:07:10) roam y -16
-\i (00:07:10) roam y -32
-\i (00:07:10) roam y -48
-\i (00:07:10) roam y -32
-\i (00:07:10) roam x -16
-\i (00:07:10) roam y -32
-\i (00:07:10) roam y -16
-\i (00:07:10) roam y -48
-\i (00:07:10) roam end
-\i (00:07:12) zoom in 1 
-\i (00:07:12) setwindow pcb
-\i (00:07:12) zoom in 474.0941 282.2147
-\i (00:07:12) trapsize 976
-\i (00:07:12) zoom in 1 
-\i (00:07:12) setwindow pcb
-\i (00:07:12) zoom in 473.9184 282.4490
-\i (00:07:12) trapsize 488
-\i (00:07:13) pick grid 473.6353 284.8607
-\t (00:07:13) last pick:  473.6000 284.9000
-\i (00:07:15) pick grid tgl 476.0860 282.3318
-\t (00:07:15) last pick:  476.1000 282.3000
-\i (00:07:16) zoom out 1 
-\i (00:07:16) setwindow pcb
-\i (00:07:16) zoom out 476.7304 283.2204
-\i (00:07:16) trapsize 976
-\i (00:07:16) zoom out 1 
-\i (00:07:16) setwindow pcb
-\i (00:07:16) zoom out 476.7305 283.4156
-\i (00:07:16) trapsize 1953
-\i (00:07:16) zoom out 1 
-\i (00:07:16) setwindow pcb
-\i (00:07:16) zoom out 476.6523 283.8843
-\i (00:07:16) trapsize 3906
-\i (00:07:16) zoom in 1 
-\i (00:07:16) setwindow pcb
-\i (00:07:16) zoom in 481.4951 287.6336
-\i (00:07:16) trapsize 1953
-\i (00:07:16) zoom in 1 
-\i (00:07:16) setwindow pcb
-\i (00:07:16) zoom in 481.4951 287.6727
-\i (00:07:16) trapsize 976
-\i (00:07:17) pick grid tgl 481.2803 287.8875
-\t (00:07:17) last pick:  481.3000 287.9000
-\i (00:07:18) zoom in 1 
-\i (00:07:18) setwindow pcb
-\i (00:07:18) zoom in 479.6009 289.2544
-\i (00:07:18) trapsize 488
-\i (00:07:18) zoom in 1 
-\i (00:07:18) setwindow pcb
-\i (00:07:18) zoom in 479.5424 289.3326
-\i (00:07:18) trapsize 244
-\i (00:07:18) zoom out 1 
-\i (00:07:18) setwindow pcb
-\i (00:07:18) zoom out 479.4935 289.3716
-\i (00:07:18) trapsize 488
-\i (00:07:18) zoom out 1 
-\i (00:07:18) setwindow pcb
-\i (00:07:18) zoom out 479.4936 289.3717
-\i (00:07:18) trapsize 976
-\i (00:07:18) zoom out 1 
-\i (00:07:18) setwindow pcb
-\i (00:07:18) zoom out 479.3375 289.3717
-\i (00:07:18) trapsize 1953
-\i (00:07:20) pick grid tgl 476.7597 292.3399
-\t (00:07:20) last pick:  476.8000 292.3000
-\i (00:07:20) zoom in 1 
-\i (00:07:20) setwindow pcb
-\i (00:07:20) zoom in 474.1821 282.4588
-\i (00:07:20) trapsize 976
-\i (00:07:20) zoom in 1 
-\i (00:07:20) setwindow pcb
-\i (00:07:20) zoom in 474.2016 282.4589
-\i (00:07:20) trapsize 488
-\i (00:07:20) zoom in 1 
-\i (00:07:20) setwindow pcb
-\i (00:07:20) zoom in 474.2212 282.4686
-\i (00:07:20) trapsize 244
-\i (00:07:20) zoom in 1 
-\i (00:07:20) setwindow pcb
-\i (00:07:20) zoom in 474.2212 282.4735
-\i (00:07:20) trapsize 122
-\i (00:07:21) zoom out 1 
-\i (00:07:21) setwindow pcb
-\i (00:07:21) zoom out 474.1675 282.6615
-\i (00:07:21) trapsize 244
-\i (00:07:21) zoom out 1 
-\i (00:07:21) setwindow pcb
-\i (00:07:21) zoom out 474.1626 282.6615
-\i (00:07:21) trapsize 488
-\i (00:07:21) zoom out 1 
-\i (00:07:21) setwindow pcb
-\i (00:07:21) zoom out 474.0749 282.8373
-\i (00:07:21) trapsize 976
-\i (00:07:23) prepopup 473.6452 285.2782
-\i (00:07:29) prepopup 473.1765 285.4344
-\i (00:07:30) pick grid 473.6843 285.8250
-\t (00:07:30) last pick:  473.7000 285.8000
-\i (00:07:32) pick grid tgl 476.6525 282.4272
-\t (00:07:32) last pick:  476.7000 282.4000
-\i (00:07:33) pick grid tgl 481.1829 284.9072
-\t (00:07:33) last pick:  481.2000 284.9000
-\i (00:07:33) zoom in 1 
-\i (00:07:33) setwindow pcb
-\i (00:07:33) zoom in 480.5775 285.9617
-\i (00:07:33) trapsize 488
-\i (00:07:34) zoom out 1 
-\i (00:07:34) setwindow pcb
-\i (00:07:34) zoom out 480.5482 285.9617
-\i (00:07:34) trapsize 976
-\i (00:07:34) zoom out 1 
-\i (00:07:34) setwindow pcb
-\i (00:07:34) zoom out 480.5482 285.9617
-\i (00:07:34) trapsize 1953
-\i (00:07:34) zoom out 1 
-\i (00:07:34) setwindow pcb
-\i (00:07:34) zoom out 480.5483 285.9617
-\i (00:07:34) trapsize 3906
-\i (00:07:35) roam start
-\i (00:07:35) roam y 48
-\i (00:07:35) roam x -16
-\i (00:07:35) roam y 80
-\i (00:07:35) roam y -32
-\i (00:07:35) roam y -32
-\i (00:07:35) roam y -32
-\i (00:07:35) roam y -16
-\i (00:07:35) roam y -32
-\i (00:07:36) roam y -32
-\i (00:07:36) roam x 16
-\i (00:07:36) roam y -32
-\i (00:07:36) roam y -16
-\i (00:07:36) roam x 16
-\i (00:07:36) roam y -16
-\i (00:07:36) roam y -16
-\i (00:07:36) roam end
-\i (00:07:36) zoom in 1 
-\i (00:07:36) setwindow pcb
-\i (00:07:36) zoom in 478.9760 292.2129
-\i (00:07:36) trapsize 1953
-\i (00:07:36) zoom in 1 
-\i (00:07:36) setwindow pcb
-\i (00:07:36) zoom in 478.9761 292.2129
-\i (00:07:36) trapsize 976
-\i (00:07:36) zoom in 1 
-\i (00:07:36) setwindow pcb
-\i (00:07:36) zoom in 478.8003 292.5448
-\i (00:07:36) trapsize 488
-\i (00:07:37) pick grid tgl 478.2731 292.3691
-\t (00:07:37) last pick:  478.3000 292.4000
-\i (00:07:37) prepopup 478.2731 292.3691
-\i (00:07:38) pop dyn_option_select @:@Move 
-\i (00:07:39) move 
-\t (00:07:39) last pick:  478.3000 292.4000
-\t (00:07:39) Element has no origin, using pick.
-\t (00:07:39) Element has no origin, using pick.
-\t (00:07:39) Element has no origin, using pick.
-\t (00:07:39) Element has no origin, using pick.
-\t (00:07:39) Pick new location for the element(s).
-\i (00:07:39) zoom out 1 
-\i (00:07:39) setwindow pcb
-\i (00:07:39) zoom out 478.2633 291.8809
-\i (00:07:39) trapsize 976
-\i (00:07:39) zoom out 1 
-\i (00:07:39) setwindow pcb
-\i (00:07:39) zoom out 478.3805 292.5058
-\i (00:07:40) trapsize 1953
-\i (00:07:40) zoom out 1 
-\i (00:07:40) setwindow pcb
-\i (00:07:40) zoom out 478.5368 292.9746
-\i (00:07:40) trapsize 3906
-\i (00:07:41) zoom in 1 
-\i (00:07:41) setwindow pcb
-\i (00:07:41) zoom in 478.3024 292.8965
-\i (00:07:41) trapsize 1953
-\i (00:07:43) prepopup 478.3024 292.8966
-\i (00:07:50) pop dyn_option_select 'Snap pick to@:@Pin' 
-\i (00:07:54) zoom in 1 
-\i (00:07:54) setwindow pcb
-\i (00:07:54) zoom in 478.3415 293.0918
-\i (00:07:54) trapsize 976
-\i (00:07:57) pick grid 478.3415 293.0918
-\t (00:07:57) last pick:  478.3000 293.1000
-\i (00:07:57) generaledit 
-\i (00:07:59) zoom in 1 
-\i (00:07:59) setwindow pcb
-\i (00:07:59) zoom in 474.4360 283.2303
-\i (00:07:59) trapsize 488
-\i (00:07:59) zoom in 1 
-\i (00:07:59) setwindow pcb
-\i (00:07:59) zoom in 474.4360 283.2304
-\i (00:07:59) trapsize 244
-\i (00:08:00) prepopup 475.5979 284.1482
-\i (00:08:00) pick grid 475.1683 284.3288
-\t (00:08:00) last pick:  475.2000 284.3000
-\i (00:08:01) zoom out 1 
-\i (00:08:01) setwindow pcb
-\i (00:08:01) zoom out 474.6362 283.8260
-\i (00:08:01) trapsize 488
-\i (00:08:01) zoom out 1 
-\i (00:08:01) setwindow pcb
-\i (00:08:01) zoom out 474.4995 284.0116
-\i (00:08:01) trapsize 976
-\i (00:08:02) zoom in 1 
-\i (00:08:02) setwindow pcb
-\i (00:08:02) zoom in 474.1285 282.3712
-\i (00:08:02) trapsize 488
-\i (00:08:02) mirror 
-\t (00:08:03) Select element(s) to mirror.
-\i (00:08:06) pick grid 473.6891 283.0742
-\t (00:08:06) last pick:  473.7000 283.1000
-\i (00:08:10) done 
-\i (00:08:10) generaledit 
-\i (00:08:30) pick grid 476.0910 284.0994
-\t (00:08:30) last pick:  476.1000 284.1000
-\i (00:08:30) show measure 
-\i (00:08:32) pick grid 473.6403 283.0840
-\t (00:08:32) last pick:  473.6000 283.1000
-\i (00:08:34) pick grid 474.3042 283.0547
-\t (00:08:34) last pick:  474.3000 283.1000
-\i (00:08:36) pick grid 475.3587 283.1035
-\t (00:08:36) last pick:  475.4000 283.1000
-\i (00:08:38) done 
-\i (00:08:38) setwindow text
-\i (00:08:38) close
-\i (00:08:38) generaledit 
-\i (00:08:40) pick grid 473.6989 283.0449
-\t (00:08:40) last pick:  473.7000 283.0000
-\i (00:08:42) pick grid 476.0520 282.6836
-\t (00:08:42) last pick:  476.1000 282.7000
-\i (00:08:43) pick grid 474.2457 282.5762
-\t (00:08:43) last pick:  474.2000 282.6000
-\i (00:08:44) show measure 
-\i (00:08:46) pick grid 475.5540 283.1230
-\t (00:08:46) last pick:  475.6000 283.1000
-\i (00:08:50) setwindow text
-\i (00:08:50) close
-\i (00:08:52) done 
-\i (00:08:52) generaledit 
-\i (00:08:53) show measure 
-\i (00:08:56) pick grid 473.6598 283.0840
-\t (00:08:56) last pick:  473.7000 283.1000
-\i (00:08:58) setwindow text
-\i (00:08:58) close
-\i (00:08:59) pick grid 475.0658 282.0978
-\t (00:08:59) last pick:  475.1000 282.1000
-\i (00:09:02) done 
-\i (00:09:02) setwindow text
-\i (00:09:02) close
-\i (00:09:02) generaledit 
-\i (00:09:04) done 
-\i (00:09:04) generaledit 
-\i (00:09:04) pick grid 475.4857 282.6836
-\t (00:09:04) last pick:  475.5000 282.7000
-\i (00:09:06) move 
-\t (00:09:06) Select element(s) to move.
-\i (00:09:07) pick grid tgl 475.6517 283.0449
-\t (00:09:07) last pick:  475.7000 283.0000
-\t (00:09:07) last pick:  475.7000 283.0000
-\t (00:09:07) Element has no origin, using pick.
-\t (00:09:07) Pick new location for the element(s).
-\i (00:09:08) prepopup 475.3294 283.8846
-\i (00:09:09) oops 
-\t (00:09:09) last pick:  475.7000 283.0000
-\i (00:09:10) pick grid 475.5247 283.1230
-\t (00:09:10) last pick:  475.5000 283.1000
-\t (00:09:10) last pick:  475.5000 283.1000
-\t (00:09:10) Element has no origin, using pick.
-\t (00:09:10) Pick new location for the element(s).
-\i (00:09:11) prepopup 475.2709 283.9627
-\i (00:09:12) oops 
-\t (00:09:12) last pick:  475.5000 283.1000
-\i (00:09:12) done 
-\i (00:09:12) generaledit 
-\i (00:09:13) pick grid 473.7965 284.8317
-\t (00:09:13) last pick:  473.8000 284.8000
-\i (00:09:14) pick grid tgl 475.9348 283.0449
-\t (00:09:14) last pick:  475.9000 283.0000
-\i (00:09:15) zoom out 1 
-\i (00:09:15) setwindow pcb
-\i (00:09:15) zoom out 477.8192 284.6559
-\i (00:09:15) trapsize 976
-\i (00:09:15) zoom out 1 
-\i (00:09:15) setwindow pcb
-\i (00:09:15) zoom out 477.9364 284.6950
-\i (00:09:15) trapsize 1953
-\i (00:09:16) pick grid tgl 481.2171 289.1864
-\t (00:09:16) last pick:  481.2000 289.2000
-\i (00:09:17) pick grid tgl 478.6785 293.0529
-\t (00:09:17) last pick:  478.7000 293.1000
-\i (00:09:18) zoom in 1 
-\i (00:09:18) setwindow pcb
-\i (00:09:18) zoom in 475.6712 282.1174
-\i (00:09:18) trapsize 976
-\i (00:09:18) zoom in 1 
-\i (00:09:18) setwindow pcb
-\i (00:09:18) zoom in 475.7103 282.1760
-\i (00:09:18) trapsize 488
-\i (00:09:19) prepopup 475.4077 283.1036
-\i (00:09:20) pop dyn_option_select @:@Move 
-\i (00:09:20) move 
-\t (00:09:20) last pick:  475.4000 283.1000
-\t (00:09:20) Element has no origin, using pick.
-\t (00:09:20) Element has no origin, using pick.
-\t (00:09:20) Element has no origin, using pick.
-\t (00:09:20) Element has no origin, using pick.
-\t (00:09:20) Pick new location for the element(s).
-\e (00:09:22) Command not found: place manual
-\i (00:09:30) ipick -3.7 
-\t (00:09:30) last pick:  471.7000 283.1000
-\i (00:09:30) generaledit 
-\i (00:09:34) ipick 0 -5 
-\t (00:09:34) last pick:  471.7000 278.1000
-\i (00:09:38) pick grid 470.6624 283.0255
-\t (00:09:38) last pick:  470.7000 283.0000
-\i (00:09:38) pick grid tgl 470.0473 283.6699
-\t (00:09:38) last pick:  470.0000 283.7000
-\i (00:09:39) zoom out 1 
-\i (00:09:39) setwindow pcb
-\i (00:09:39) zoom out 473.4744 283.9823
-\i (00:09:39) trapsize 976
-\i (00:09:40) zoom in 1 
-\i (00:09:40) setwindow pcb
-\i (00:09:40) zoom in 476.5793 285.6423
-\i (00:09:40) trapsize 488
-\i (00:09:40) zoom out 1 
-\i (00:09:40) setwindow pcb
-\i (00:09:40) zoom out 476.5501 285.6423
-\i (00:09:40) trapsize 976
-\i (00:09:40) zoom out 1 
-\i (00:09:40) setwindow pcb
-\i (00:09:40) zoom out 476.5500 285.6423
-\i (00:09:40) trapsize 1953
-\i (00:09:41) zoom out 1 
-\i (00:09:41) setwindow pcb
-\i (00:09:41) zoom out 476.5110 285.6423
-\i (00:09:41) trapsize 3906
-\i (00:09:42) pick grid tgl 477.7608 286.5014
-\t (00:09:42) last pick:  477.8000 286.5000
-\i (00:09:44) pick grid tgl 475.8861 292.7503
-\t (00:09:44) last pick:  475.9000 292.8000
-\i (00:09:46) move 
-\i (00:09:51) ipick 0 -5 
-\t (00:09:51) last pick:  475.9000 287.8000
-\t (00:09:51) Element has no origin, using pick.
-\t (00:09:51) Element has no origin, using pick.
-\t (00:09:51) Element has no origin, using pick.
-\t (00:09:51) Element has no origin, using pick.
-\t (00:09:51) Pick new location for the element(s).
-\i (00:09:55) prepopup 473.6209 281.2680
-\i (00:09:57) oops 
-\t (00:09:57) Reselect origin.
-\i (00:09:57) generaledit 
-\i (00:09:58) zoom in 1 
-\i (00:09:58) setwindow pcb
-\i (00:09:58) zoom in 481.9788 289.2353
-\i (00:09:58) trapsize 1953
-\i (00:10:00) move 
-\i (00:10:04) ipick 0 -5 
-\t (00:10:04) last pick:  475.9000 282.8000
-\t (00:10:04) Element has no origin, using pick.
-\t (00:10:04) Element has no origin, using pick.
-\t (00:10:04) Element has no origin, using pick.
-\t (00:10:04) Element has no origin, using pick.
-\t (00:10:04) Pick new location for the element(s).
-\w (00:10:04) Save pending
-\i (00:10:10) pick grid 476.3157 282.7521
-\t (00:10:10) last pick:  476.3000 282.8000
-\t (00:10:10) Performing autosave...
-\t (00:10:10) Autosave successful
-\i (00:10:10) generaledit 
-\i (00:10:11) undo 
-\i (00:10:11) trapsize 1953
-\i (00:10:11) generaledit 
-\i (00:10:12) undo 
-\i (00:10:12) trapsize 3906
-\i (00:10:12) generaledit 
-\i (00:10:12) undo 
-\i (00:10:12) trapsize 488
-\i (00:10:12) generaledit 
-\i (00:10:13) zoom out 1 
-\i (00:10:13) setwindow pcb
-\i (00:10:13) zoom out 475.7396 284.1874
-\i (00:10:13) trapsize 976
-\i (00:10:14) zoom out 1 
-\i (00:10:14) setwindow pcb
-\i (00:10:14) zoom out 475.7592 284.2264
-\i (00:10:14) trapsize 1953
-\i (00:10:17) prepopup 480.7192 283.0939
-\i (00:10:18) pop dyn_option_select @:@Move 
-\i (00:10:18) move 
-\t (00:10:18) last pick:  480.7000 283.1000
-\t (00:10:18) Element has no origin, using pick.
-\t (00:10:18) Element has no origin, using pick.
-\t (00:10:18) Element has no origin, using pick.
-\t (00:10:18) Element has no origin, using pick.
-\t (00:10:18) Pick new location for the element(s).
-\i (00:10:25) ipick -3.7 
-\t (00:10:25) last pick:  477.0000 283.1000
-\i (00:10:25) generaledit 
-\i (00:10:28) move 
-\i (00:10:33) ipick 0 -5 
-\t (00:10:33) last pick:  477.0000 278.1000
-\t (00:10:33) Element has no origin, using pick.
-\t (00:10:33) Element has no origin, using pick.
-\t (00:10:33) Element has no origin, using pick.
-\t (00:10:33) Element has no origin, using pick.
-\t (00:10:33) Pick new location for the element(s).
-\i (00:10:38) undo 
-\i (00:10:38) trapsize 1953
-\i (00:10:38) generaledit 
-\i (00:10:41) roam y 96 
-\i (00:10:41) roam y 96
-\i (00:10:42) zoom in 1 
-\i (00:10:42) setwindow pcb
-\i (00:10:42) zoom in 479.1570 280.4963
-\i (00:10:42) trapsize 976
-\i (00:10:42) zoom in 1 
-\i (00:10:42) setwindow pcb
-\i (00:10:42) zoom in 479.1570 280.5158
-\i (00:10:42) trapsize 488
-\i (00:10:43) zoom out 1 
-\i (00:10:43) setwindow pcb
-\i (00:10:43) zoom out 479.2449 280.7502
-\i (00:10:43) trapsize 976
-\i (00:10:43) zoom out 1 
-\i (00:10:43) setwindow pcb
-\i (00:10:43) zoom out 479.2254 280.7502
-\i (00:10:43) trapsize 1953
-\i (00:10:43) prepopup 479.8112 281.2969
-\i (00:10:44) pick grid 479.4597 281.8047
-\t (00:10:44) last pick:  479.5000 281.8000
-\i (00:10:47) roam start
-\i (00:10:47) roam x 32
-\i (00:10:47) roam y -48
-\i (00:10:47) roam y -16
-\i (00:10:47) roam x 16
-\i (00:10:47) roam y -32
-\i (00:10:47) roam x 16
-\i (00:10:47) roam y -16
-\i (00:10:47) roam x 16
-\i (00:10:47) roam y -16
-\i (00:10:47) roam y -16
-\i (00:10:47) roam y -32
-\i (00:10:48) roam y -32
-\i (00:10:48) roam x 16
-\i (00:10:48) roam y -32
-\i (00:10:48) roam x 16
-\i (00:10:48) roam y -32
-\i (00:10:48) roam x 16
-\i (00:10:48) roam y -32
-\i (00:10:48) roam end
-\i (00:10:50) pick grid 476.2812 282.9568
-\t (00:10:50) last pick:  476.3000 283.0000
-\i (00:10:53) move 
-\t (00:10:54) last pick:  476.3000 283.0000
-\t (00:10:54) Element has no origin, using pick.
-\t (00:10:54) Pick new location for the element(s).
-\i (00:10:57) ipick 0 -5 
-\t (00:10:57) last pick:  476.3000 278.0000
-\i (00:10:57) generaledit 
-\i (00:10:59) pick grid 470.1105 285.6906
-\t (00:10:59) last pick:  470.1000 285.7000
-\i (00:11:00) pick grid tgl 477.5310 286.8232
-\t (00:11:00) last pick:  477.5000 286.8000
-\i (00:11:03) move 
-\i (00:11:05) ipick 0 -5 
-\t (00:11:05) last pick:  477.5000 281.8000
-\t (00:11:05) Element has no origin, using pick.
-\t (00:11:05) Element has no origin, using pick.
-\t (00:11:05) Pick new location for the element(s).
-\i (00:11:08) zoom in 1 
-\i (00:11:08) setwindow pcb
-\i (00:11:08) zoom in 477.4920 277.4499
-\i (00:11:08) trapsize 976
-\i (00:11:08) zoom in 1 
-\i (00:11:08) setwindow pcb
-\i (00:11:08) zoom in 477.4138 277.4109
-\i (00:11:08) trapsize 488
-\i (00:11:11) pick grid 477.4919 276.8446
-\t (00:11:11) last pick:  477.5000 276.8000
-\i (00:11:11) generaledit 
-\i (00:11:12) zoom out 1 
-\i (00:11:12) setwindow pcb
-\i (00:11:12) zoom out 478.4683 280.7599
-\i (00:11:12) trapsize 976
-\i (00:11:12) zoom out 1 
-\i (00:11:12) setwindow pcb
-\i (00:11:12) zoom out 478.5074 280.7599
-\i (00:11:12) trapsize 1953
-\i (00:11:13) roam start
-\i (00:11:13) roam y -16
-\i (00:11:13) roam y -16
-\i (00:11:13) roam y -32
-\i (00:11:13) roam y -32
-\i (00:11:13) roam y -48
-\i (00:11:13) roam y -64
-\i (00:11:14) roam y -16
-\i (00:11:14) roam y -16
-\i (00:11:14) roam end
-\i (00:11:15) pick grid 474.6799 292.8378
-\t (00:11:15) last pick:  474.7000 292.8000
-\i (00:11:15) pick grid 475.1486 292.9941
-\t (00:11:15) last pick:  475.1000 293.0000
-\i (00:11:24) setwindow form.mini
-\i (00:11:24) FORM mini class PACKAGE GEOMETRY 
-\i (00:11:24) setwindow pcb
-\i (00:11:24) pick grid 481.0459 290.5726
-\t (00:11:24) last pick:  481.0000 290.6000
-\i (00:11:25) pick grid 476.6327 292.9159
-\t (00:11:25) last pick:  476.6000 292.9000
-\i (00:11:28) pick grid 481.9052 288.1512
-\t (00:11:28) last pick:  481.9000 288.2000
-\i (00:11:28) pick grid 477.6481 285.8860
-\t (00:11:28) last pick:  477.6000 285.9000
-\i (00:11:31) pick grid 475.6563 292.9941
-\t (00:11:31) last pick:  475.7000 293.0000
-\i (00:11:42) pick grid 477.5700 285.8860
-\t (00:11:42) last pick:  477.6000 285.9000
-\i (00:11:43) pick grid tgl 474.7971 278.1920
-\t (00:11:43) last pick:  474.8000 278.2000
-\i (00:11:44) pick grid 472.4537 280.8088
-\t (00:11:44) last pick:  472.5000 280.8000
-\i (00:11:44) pick grid 472.7271 277.9968
-\t (00:11:44) last pick:  472.7000 278.0000
-\i (00:11:50) ipick 0 2.5 
-\t (00:11:50) last pick:  472.7000 280.5000
-\i (00:11:53) move 
-\t (00:11:53) Select element(s) to move.
-\i (00:11:55) pick grid 473.6254 277.9186
-\t (00:11:55) last pick:  473.6000 277.9000
-\t (00:11:55) last pick:  473.6000 277.9000
-\t (00:11:55) Element has no origin, using pick.
-\t (00:11:55) Pick new location for the element(s).
-\i (00:11:59) ipick 0 2.5 
-\t (00:11:59) last pick:  473.6000 280.4000
-\i (00:12:01) pick grid 469.8761 285.3392
-\t (00:12:01) last pick:  469.9000 285.3000
-\t (00:12:01) last pick:  469.9000 285.3000
-\t (00:12:01) Element has no origin, using pick.
-\t (00:12:01) Pick new location for the element(s).
-\i (00:12:04) zoom in 1 
-\i (00:12:04) setwindow pcb
-\i (00:12:04) zoom in 470.8915 285.8860
-\i (00:12:04) trapsize 976
-\i (00:12:05) zoom in 1 
-\i (00:12:05) setwindow pcb
-\i (00:12:05) zoom in 470.8329 285.9055
-\i (00:12:05) trapsize 488
-\i (00:12:05) zoom out 1 
-\i (00:12:05) setwindow pcb
-\i (00:12:05) zoom out 470.7548 286.7648
-\i (00:12:05) trapsize 976
-\i (00:12:10) pick grid 469.8565 287.8387
-\t (00:12:10) last pick:  469.9000 287.8000
-\i (00:12:12) pick grid 477.4723 286.4328
-\t (00:12:12) last pick:  477.5000 286.4000
-\t (00:12:12) last pick:  477.5000 286.4000
-\t (00:12:12) Element has no origin, using pick.
-\t (00:12:12) Pick new location for the element(s).
-\i (00:12:14) pick grid 477.4528 288.9323
-\t (00:12:14) last pick:  477.5000 288.9000
-\i (00:12:15) zoom out 1 
-\i (00:12:15) setwindow pcb
-\i (00:12:15) zoom out 476.5154 288.6589
-\i (00:12:15) trapsize 1953
-\i (00:12:16) prepopup 476.5155 289.6354
-\i (00:12:17) pick grid 475.5000 290.8851
-\t (00:12:17) last pick:  475.5000 290.9000
-\i (00:12:18) roam start
-\i (00:12:18) roam x 16
-\i (00:12:18) roam y -16
-\i (00:12:18) roam y -16
-\i (00:12:19) roam x 16
-\i (00:12:19) roam y -16
-\i (00:12:19) roam end
-\i (00:12:20) pick grid 475.9688 292.8768
-\t (00:12:20) last pick:  476.0000 292.9000
-\t (00:12:20) last pick:  476.0000 292.9000
-\t (00:12:20) Element has no origin, using pick.
-\t (00:12:20) Pick new location for the element(s).
-\i (00:12:21) zoom in 1 
-\i (00:12:21) setwindow pcb
-\i (00:12:21) zoom in 476.1250 290.9240
-\i (00:12:21) trapsize 976
-\i (00:12:21) zoom in 1 
-\i (00:12:21) setwindow pcb
-\i (00:12:21) zoom in 476.1250 290.9240
-\i (00:12:21) trapsize 488
-\i (00:12:24) pick grid 476.0469 290.4358
-\t (00:12:24) last pick:  476.0000 290.4000
-\i (00:12:25) zoom out 1 
-\i (00:12:25) setwindow pcb
-\i (00:12:25) zoom out 475.7149 291.0509
-\i (00:12:25) trapsize 976
-\i (00:12:25) zoom out 1 
-\i (00:12:25) setwindow pcb
-\i (00:12:25) zoom out 475.7149 291.0705
-\i (00:12:25) trapsize 1953
-\i (00:12:26) pick grid 479.3081 288.3757
-\t (00:12:26) last pick:  479.3000 288.4000
-\i (00:12:28) zoom in 1 
-\i (00:12:28) setwindow pcb
-\i (00:12:28) zoom in 478.0583 286.7353
-\i (00:12:28) trapsize 976
-\i (00:12:28) zoom in 1 
-\i (00:12:28) setwindow pcb
-\i (00:12:28) zoom in 478.1169 286.9306
-\i (00:12:28) trapsize 488
-\i (00:12:29) zoom out 1 
-\i (00:12:29) setwindow pcb
-\i (00:12:29) zoom out 477.8436 287.2528
-\i (00:12:29) trapsize 976
-\i (00:12:33) pick grid 478.7808 286.2960
-\t (00:12:33) last pick:  478.8000 286.3000
-\i (00:13:00) add rect 
-\i (00:13:04) pick grid 471.9266 289.6157
-\t (00:13:04) last pick:  471.9000 289.6000
-\i (00:13:06) pick grid 475.5588 281.6484
-\t (00:13:06) last pick:  475.6000 281.6000
-\i (00:13:20) setwindow form.mini
-\i (00:13:20) FORM mini subclass PLACE_BOUND_TOP 
-\i (00:13:21) setwindow pcb
-\i (00:13:21) zoom out 1 
-\i (00:13:21) setwindow pcb
-\i (00:13:21) zoom out 476.6523 288.8346
-\i (00:13:21) trapsize 1953
-\i (00:13:24) pick grid 470.0129 290.6313
-\t (00:13:24) last pick:  470.0000 290.6000
-\i (00:13:26) pick grid 477.5116 280.6331
-\t (00:13:26) last pick:  477.5000 280.6000
-\i (00:13:47) label refdes 
-\t (00:13:47) Pick text location.
-\i (00:13:48) zoom in 1 
-\i (00:13:48) setwindow pcb
-\i (00:13:48) zoom in 479.8939 290.1236
-\i (00:13:48) trapsize 976
-\i (00:13:49) zoom out 1 
-\i (00:13:49) setwindow pcb
-\i (00:13:49) zoom out 478.4293 290.4165
-\i (00:13:49) trapsize 1953
-\i (00:13:51) zoom in 1 
-\i (00:13:51) setwindow pcb
-\i (00:13:51) zoom in 472.9226 290.9242
-\i (00:13:51) trapsize 976
-\i (00:13:51) zoom in 1 
-\i (00:13:51) setwindow pcb
-\i (00:13:51) zoom in 472.9225 290.9242
-\i (00:13:51) trapsize 488
-\i (00:13:51) zoom out 1 
-\i (00:13:51) setwindow pcb
-\i (00:13:51) zoom out 472.9226 290.9242
-\i (00:13:51) trapsize 976
-\i (00:13:51) zoom out 1 
-\i (00:13:51) setwindow pcb
-\i (00:13:51) zoom out 472.8835 290.9242
-\i (00:13:51) trapsize 1953
-\i (00:13:51) zoom out 1 
-\i (00:13:51) setwindow pcb
-\i (00:13:51) zoom out 472.8053 290.9634
-\i (00:13:51) trapsize 3906
-\i (00:13:52) roam start
-\i (00:13:53) roam y -16
-\i (00:13:53) roam y -16
-\i (00:13:53) roam x 16
-\i (00:13:53) roam y -32
-\i (00:13:53) roam y -16
-\i (00:13:53) roam x 16
-\i (00:13:53) roam y -16
-\i (00:13:53) roam end
-\i (00:13:53) zoom in 1 
-\i (00:13:53) setwindow pcb
-\i (00:13:53) zoom in 474.6019 290.7287
-\i (00:13:53) trapsize 1953
-\i (00:13:53) zoom in 1 
-\i (00:13:53) setwindow pcb
-\i (00:13:53) zoom in 474.6019 290.7288
-\i (00:13:53) trapsize 976
-\i (00:13:54) zoom in 1 
-\i (00:13:54) setwindow pcb
-\i (00:13:54) zoom in 474.6019 290.7288
-\i (00:13:54) trapsize 488
-\i (00:13:57) pick grid 471.1358 291.0315
-\t (00:13:57) last pick:  471.1000 291.0000
-\t (00:13:57) Enter text string.
-\i (00:14:00) setwindow pcb
-\i (00:14:00) pick 471.1000 291.0000
-\i (00:14:04) setwindow form.mini
-\i (00:14:04) FORM mini subclass SILKSCREEN_TOP 
-\i (00:14:06) setwindow pcb
-\i (00:14:06) pick grid 471.1455 291.0413
-\t (00:14:06) last pick:  471.1000 291.0000
-\t (00:14:06) Enter text string.
-\i (00:14:09) setwindow pcb
-\i (00:14:09) pick 471.1000 291.0000
-\i (00:14:10) zoom out 1 
-\i (00:14:10) setwindow pcb
-\i (00:14:10) zoom out 472.2489 291.3342
-\i (00:14:10) trapsize 976
-\i (00:14:14) done 
-\i (00:14:14) generaledit 
-\i (00:14:27) add line 
-\i (00:14:29) zoom in 1 
-\i (00:14:29) setwindow pcb
-\i (00:14:29) zoom in 476.8378 288.0341
-\i (00:14:29) trapsize 488
-\i (00:14:31) pick grid 476.0079 288.8055
-\t (00:14:31) last pick:  476.0000 288.8000
-\i (00:14:35) prepopup 476.1739 288.6102
-\i (00:14:35) oops 
-\i (00:14:38) setwindow form.mini
-\i (00:14:38) FORM mini lock_direction 45 
-\i (00:14:39) setwindow pcb
-\i (00:14:39) pick grid 475.9493 288.7078
-\t (00:14:39) last pick:  475.9000 288.7000
-\i (00:14:44) pick grid 475.8517 287.8193
-\t (00:14:44) last pick:  475.9000 287.8000
-\i (00:14:49) pick grid 475.4709 288.2489
-\t (00:14:49) last pick:  475.5000 288.2000
-\i (00:14:51) pick grid 475.8517 288.6590
-\t (00:14:51) last pick:  475.9000 288.7000
-\i (00:14:53) done 
-\i (00:14:53) generaledit 
-\i (00:14:59) pick grid 475.9396 288.3270
-\t (00:14:59) last pick:  475.9000 288.3000
-\i (00:15:00) pick grid tgl 475.5978 288.3954
-\t (00:15:00) last pick:  475.6000 288.4000
-\i (00:15:01) pick grid tgl 475.6857 287.9755
-\t (00:15:01) last pick:  475.7000 288.0000
-\i (00:15:04) setwindow form.mini
-\i (00:15:04) FORM mini class PACKAGE GEOMETRY 
-\i (00:15:05) setwindow pcb
-\i (00:15:05) pick grid 478.8199 288.2392
-\t (00:15:05) last pick:  478.8000 288.2000
-\i (00:15:06) zoom out 1 
-\i (00:15:06) setwindow pcb
-\i (00:15:06) zoom out 479.4741 289.0105
-\i (00:15:06) trapsize 976
-\i (00:15:07) pick grid 479.8646 289.2058
-\t (00:15:07) last pick:  479.9000 289.2000
-\i (00:15:08) zoom in 1 
-\i (00:15:08) setwindow pcb
-\i (00:15:08) zoom in 476.3301 288.1513
-\i (00:15:08) trapsize 488
-\i (00:15:08) zoom in 1 
-\i (00:15:08) setwindow pcb
-\i (00:15:08) zoom in 476.2130 288.1708
-\i (00:15:08) trapsize 244
-\i (00:15:09) pick grid 475.9396 288.1611
-\t (00:15:09) last pick:  475.9000 288.2000
-\i (00:15:10) pick grid tgl 475.6857 288.4442
-\t (00:15:10) last pick:  475.7000 288.4000
-\i (00:15:11) pick grid tgl 475.7102 287.9951
-\t (00:15:11) last pick:  475.7000 288.0000
-\i (00:15:12) delete 
-\i (00:15:12) generaledit 
-\i (00:15:13) pick grid 475.4807 288.2099
-\t (00:15:13) last pick:  475.5000 288.2000
-\i (00:15:13) delete 
-\i (00:15:13) generaledit 
-\i (00:15:17) add line 
-\i (00:15:19) zoom out 1 
-\i (00:15:19) setwindow pcb
-\i (00:15:19) zoom out 476.1983 288.7713
-\i (00:15:19) trapsize 488
-\i (00:15:21) pick grid 475.9055 288.5175
-\t (00:15:21) last pick:  475.9000 288.5000
-\i (00:15:23) pick grid 475.8763 287.7462
-\t (00:15:23) last pick:  475.9000 287.7000
-\i (00:15:26) pick grid 475.4564 288.1270
-\t (00:15:26) last pick:  475.5000 288.1000
-\i (00:15:28) pick grid 475.8860 288.4589
-\t (00:15:28) last pick:  475.9000 288.5000
-\i (00:15:29) done 
-\i (00:15:29) generaledit 
-\i (00:15:31) done 
-\i (00:15:31) generaledit 
-\i (00:15:32) pick grid 478.0829 288.1758
-\t (00:15:32) last pick:  478.1000 288.2000
-\i (00:15:33) save 
-\t (00:15:33) Symbol 'connector_2p.psm' created.
-\i (00:15:33) generaledit 
-\i (00:16:34) pick grid 475.9446 285.4126
-\t (00:16:34) last pick:  475.9000 285.4000
-\i (00:16:34) zoom out 1 
-\i (00:16:34) setwindow pcb
-\i (00:16:34) zoom out 476.1106 285.4907
-\i (00:16:34) trapsize 976
-\i (00:16:35) pick grid 478.2000 286.4086
-\t (00:16:35) last pick:  478.2000 286.4000
-\i (00:16:36) save 
-\i (00:16:37) fillin yes 
-\t (00:16:37) Symbol 'connector_2p.psm' created.
-\i (00:16:37) generaledit 
-\i (00:16:38) exit 
-\t (00:16:38)     Journal end - Mon Aug 31 08:17:46 2026
+\t (00:00:00) allegro 17.2 S083 Windows SPB 64-bit Edition
+\t (00:00:00)     Journal start - Wed Sep 02 18:07:55 2026
+\t (00:00:00)         Host=爱在新歌年 User=27459 Pid=21036 CPUs=16
+\t (00:00:00) CmdLine= d:\cadence\spb_17.2\tools\bin\allegro.exe E:\desktop\Cadence_study\BUCK\PCB_LIB\sot23-6.dra
+\t (00:00:00) 
+   (00:00:00) Loading axlcore.cxt 
+\t (00:00:00) Opening existing design...
+\i (00:00:00) QtSignal SPBFoldDockArea FoldAreaTabWidget currentChanged sot23-6
+\d (00:00:00) Design opened: E:/desktop/Cadence_study/BUCK/PCB_LIB/sot23-6.dra
+\i (00:00:01) trapsize 6885
+\i (00:00:01) trapsize 7080
+\i (00:00:01) trapsize 6885
+\i (00:00:01) trapsize 7323
+\i (00:00:01) trapsize 11407
+\i (00:00:01) generaledit 
+\i (00:00:03) zoom in 1 
+\i (00:00:03) setwindow pcb
+\i (00:00:03) zoom in 4.426 243.316
+\i (00:00:03) trapsize 5703
+\i (00:00:04) zoom out 1 
+\i (00:00:04) setwindow pcb
+\i (00:00:04) zoom out 35.225 205.674
+\i (00:00:04) trapsize 11407
+\i (00:00:05) zoom out 1 
+\i (00:00:05) setwindow pcb
+\i (00:00:05) zoom out 79.711 82.480
+\i (00:00:05) trapsize 22814
+\i (00:00:05) zoom out 1 
+\i (00:00:05) setwindow pcb
+\i (00:00:05) zoom out 935.223 -114.205
+\i (00:00:05) trapsize 22814
+\i (00:00:05) zoom in 1 
+\i (00:00:05) setwindow pcb
+\i (00:00:05) zoom in 182.373 -168.957
+\i (00:00:05) trapsize 11407
+\i (00:00:05) zoom in 1 
+\i (00:00:05) setwindow pcb
+\i (00:00:05) zoom in -314.965 -173.519
+\i (00:00:05) trapsize 5703
+\i (00:00:06) roam start
+\i (00:00:06) roam y -16
+\i (00:00:06) roam x 32
+\i (00:00:06) roam y -32
+\i (00:00:06) roam y -32
+\i (00:00:06) roam y -32
+\i (00:00:06) roam end
+\i (00:00:09) prmed 
+\i (00:00:10) setwindow form.prmedit
+\i (00:00:10) FORM prmedit design  
+\i (00:01:47) FORM prmedit cancel  
+\i (00:01:47) setwindow pcb
+\i (00:01:47) generaledit 
+\i (00:01:49) zoom out 1 
+\i (00:01:49) setwindow pcb
+\i (00:01:49) zoom out 83.134 135.605
+\i (00:01:49) trapsize 11407
+\i (00:01:50) zoom in 1 
+\i (00:01:50) setwindow pcb
+\i (00:01:50) zoom in -27.513 124.198
+\i (00:01:50) trapsize 5703
+\i (00:01:50) zoom in 1 
+\i (00:01:50) setwindow pcb
+\i (00:01:50) zoom in -27.512 124.198
+\i (00:01:50) trapsize 2852
+\i (00:01:51) zoom out 1 
+\i (00:01:51) setwindow pcb
+\i (00:01:51) zoom out 83.134 91.689
+\i (00:01:51) trapsize 5703
+\i (00:01:51) zoom out 1 
+\i (00:01:51) setwindow pcb
+\i (00:01:51) zoom out 83.134 91.688
+\i (00:01:51) trapsize 11407
+\i (00:01:51) roam start
+\i (00:01:52) roam y -16
+\i (00:01:52) roam y -32
+\i (00:01:52) roam end
+\i (00:01:52) roam start
+\i (00:01:52) roam y -64
+\i (00:01:53) roam y -16
+\i (00:01:53) roam y -32
+\i (00:01:53) roam y -16
+\i (00:01:53) roam y -48
+\i (00:01:53) roam y -48
+\i (00:01:53) roam y -16
+\i (00:01:53) roam y 80
+\i (00:01:53) roam y 96
+\i (00:01:53) roam y 96
+\i (00:01:53) roam y 80
+\i (00:01:54) roam y 80
+\i (00:01:54) roam y -48
+\i (00:01:54) roam y -144
+\i (00:01:54) roam y -240
+\i (00:01:54) roam y 32
+\i (00:01:54) roam y 112
+\i (00:01:54) roam y 80
+\i (00:01:54) roam y 64
+\i (00:01:54) roam y 32
+\i (00:01:54) roam y 32
+\i (00:01:55) roam y 16
+\i (00:01:55) roam y 16
+\i (00:01:55) roam y -16
+\i (00:01:55) roam y -32
+\i (00:01:55) roam y -48
+\i (00:01:55) roam y -48
+\i (00:01:55) roam y -16
+\i (00:01:55) roam y -16
+\i (00:01:55) roam end
+\i (00:01:58) chg origin 
+\t (00:01:58) Pick new location for drawing origin.
+\i (00:01:59) zoom in 1 
+\i (00:01:59) setwindow pcb
+\i (00:01:59) zoom in 45.491 36.365
+\i (00:01:59) trapsize 5703
+\i (00:01:59) zoom in 1 
+\i (00:01:59) setwindow pcb
+\i (00:01:59) zoom in 27.241 67.164
+\i (00:01:59) trapsize 2852
+\i (00:02:01) pick grid 40.929 108.229
+\t (00:02:01) last pick:  0.000 100.000
+\i (00:02:01) trapsize 2852
+\t (00:02:01) Pick point (0.000 100.000) changed to origin (0.000, 0.000)
+\i (00:02:01) generaledit 
+\i (00:02:02) zoom out 1 
+\i (00:02:02) setwindow pcb
+\i (00:02:02) zoom out 54.047 -6.030
+\i (00:02:02) trapsize 5703
+\i (00:02:02) zoom out 1 
+\i (00:02:02) setwindow pcb
+\i (00:02:02) zoom out 54.048 -6.029
+\i (00:02:02) trapsize 11407
+\i (00:02:02) pick grid 289.597 73.819
+\t (00:02:02) last pick:  300.000 100.000
+\i (00:02:03) save 
+\i (00:02:04) fillin yes 
+\t (00:02:05) Symbol 'sot23-6.psm' created.
+\i (00:02:05) generaledit 
+\i (00:02:06) trapsize 19075
+\i (00:02:07) exit 
+\t (00:02:07)     Journal end - Wed Sep 02 18:10:02 2026

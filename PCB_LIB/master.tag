@@ -1,1 +1,1 @@
-CONNECTOR_2P.dra
+sot23-6.dra

@@ -1,6 +1,6 @@
 FILE_TYPE=LIBRARY_PARTS;
-{ Using PSTWRITER 17.2.0 d001Aug-31-2026 at 06:48:12}
-primitive 'CAP_C0402_22NF';
+{ Using PSTWRITER 17.2.0 d001Sep-02-2026 at 17:58:14}
+primitive 'CAP_R0402_22NF';
   pin
     '1':
       PIN_NUMBER='(1)';
@@ -11,7 +11,7 @@ primitive 'CAP_C0402_22NF';
   end_pin;
   body
     PART_NAME='CAP';
-    JEDEC_TYPE='c0402';
+    JEDEC_TYPE='r0402';
     VALUE='22nF';
   end_body;
 end_primitive;
@@ -30,7 +30,7 @@ primitive 'CAP_C0805_22UF';
     VALUE='22uF';
   end_body;
 end_primitive;
-primitive 'CAP_C0402_0.1UF';
+primitive 'CAP_R0402_0.1UF';
   pin
     '1':
       PIN_NUMBER='(1)';
@@ -41,7 +41,7 @@ primitive 'CAP_C0402_0.1UF';
   end_pin;
   body
     PART_NAME='CAP';
-    JEDEC_TYPE='c0402';
+    JEDEC_TYPE='r0402';
     VALUE='0.1uF';
   end_body;
 end_primitive;

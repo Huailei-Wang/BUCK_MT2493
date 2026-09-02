@@ -1,0 +1,81 @@
+Wed Sep 02 18:07:15 2026				Page     1
+
+
+ 
+Update Symbols/Modules Logfile
+	Wed Sep 02 18:07:15 2026
+
+------ Module Refresh Messages ------
+
+SUMMARY:    Updated 0 out of 0 modules
+
+------ End Module Messages     ------
+
+
+
+(---------------------------------------------------------------------)
+(                                                                     )
+(    Refresh Symbol                                                   )
+(                                                                     )
+(    Drawing          : BUCK.brd                                      )
+(    Software Version : 17.2S083                                      )
+(    Date/Time        : Wed Sep 02 18:07:16 2026                      )
+(                                                                     )
+(---------------------------------------------------------------------)
+
+
+Wed Sep 02 18:07:16 2026				Page     1
+
+
+------ Symbol Refresh Directives ------
+
+Input design  = 'E:/desktop/Cadence_study/BUCK/PCB/BUCK.brd'
+Output design = ''
+
+Update mechanical symbols              = 'NO'
+Update format symbols                  = 'NO'
+Update package symbols                 = 'NO'
+Update shape/flash symbols             = 'NO'
+Update symbol padstacks                = 'NO'
+Preserve padstacks replaced on pins    = 'NO'
+Reset symbol text and size locations   = 'NO'
+Reset Pin Escapes (fanouts)            = 'NO'
+Ripup Etch                             = 'NO'
+Reset custom drill data                = 'NO'
+Symbol list file                       = 'C:/Users/27459/AppData/Local/Temp/#Taaaajd29548.tmp'
+
+
+------ Library Paths ------
+PSMPATH =  . 
+           symbols 
+           .. 
+           ../symbols 
+           d:/cadence/spb_17.2/share/local/pcb/symbols 
+           d:/cadence/spb_17.2/share/pcb/pcb_lib/symbols 
+           d:/cadence/spb_17.2/share/pcb/allegrolib/symbols 
+           E:\Desktop\Cadence_study\BUCK\PCB_lib 
+
+PADPATH =  . 
+           symbols 
+           .. 
+           ../symbols 
+           d:/cadence/spb_17.2/share/local/pcb/padstacks 
+           d:/cadence/spb_17.2/share/pcb/pcb_lib/symbols 
+           d:/cadence/spb_17.2/share/pcb/allegrolib/symbols 
+           E:\Desktop\Cadence_study\BUCK\PCB_lib 
+
+
+------ Symbol Refresh Messages ------
+
+
+'SOT23-6'  symbol starting to refresh:
+     ERROR(SPMHA1-150): Symbol does not fit into the drawing ... reposition the symbol.
+     ERROR(SPMHNI-254): Unable to load symbol, 'SOT23-6': 'Symbol does not fit into the drawing ... reposition the symbol.'.
+     
+
+
+----- Symbol Update Summary ----
+
+Refresh symbol errors; due to these errors this design is NOT updated.
+       1  errors detected.
+       0  warnings detected.

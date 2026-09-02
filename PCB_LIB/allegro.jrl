@@ -1,18 +1,88 @@
 \t (00:00:01) allegro 17.2 S083 Windows SPB 64-bit Edition
-\t (00:00:01)     Journal start - Mon Aug 31 08:20:15 2026
-\t (00:00:01)         Host=爱在新歌年 User=27459 Pid=20948 CPUs=16
-\t (00:00:01) CmdLine= D:\Cadence\SPB_17.2\tools\bin\allegro.exe
+\t (00:00:01)     Journal start - Wed Sep 02 19:44:40 2026
+\t (00:00:01)         Host=爱在新歌年 User=27459 Pid=34432 CPUs=16
+\t (00:00:01) CmdLine= d:\cadence\spb_17.2\tools\bin\allegro.exe E:\desktop\Cadence_study\BUCK\PCB_LIB\c0805.dra
 \t (00:00:01) 
    (00:00:01) Loading axlcore.cxt 
-\t (00:00:04) Opening existing design...
-\i (00:00:04) QtSignal SPBFoldDockArea FoldAreaTabWidget currentChanged CONNECTOR_2P
-\d (00:00:04) Design opened: E:/desktop/Cadence_study/BUCK/PCB_LIB/CONNECTOR_2P.dra
-\i (00:00:04) trapsize 992
-\i (00:00:04) trapsize 1023
-\i (00:00:04) trapsize 992
-\i (00:00:04) trapsize 976
-\i (00:00:04) trapsize 976
-\i (00:00:05) generaledit 
-\i (00:00:08) new 
-\i (00:00:26) newdrawfillin "BUCK.brd" "Board"
-\t (00:00:26)     Journal end - Mon Aug 31 08:20:40 2026
+\t (00:00:01) Opening existing design...
+\i (00:00:01) QtSignal SPBFoldDockArea FoldAreaTabWidget currentChanged c0805
+\d (00:00:01) Design opened: E:/desktop/Cadence_study/BUCK/PCB_LIB/c0805.dra
+\i (00:00:01) trapsize 3435
+\i (00:00:01) trapsize 3594
+\i (00:00:01) trapsize 3435
+\i (00:00:01) trapsize 3801
+\i (00:00:01) trapsize 4202
+\i (00:00:01) generaledit 
+\i (00:00:02) zoom in 1 
+\i (00:00:02) setwindow pcb
+\i (00:00:02) zoom in -5.592 84.469
+\i (00:00:02) trapsize 2101
+\i (00:00:02) zoom in 1 
+\i (00:00:02) setwindow pcb
+\i (00:00:02) zoom in -5.592 83.209
+\i (00:00:02) trapsize 1050
+\i (00:00:03) pick grid 0.921 77.117
+\t (00:00:03) last pick:  0.921 77.117
+\i (00:00:04) prepopup -1.390 75.436
+\i (00:00:05) pick grid 75.501 76.066
+\t (00:00:05) last pick:  75.501 76.066
+\i (00:00:07) add text 
+\t (00:00:07) Pick text location.
+\i (00:00:08) add text 
+\t (00:00:08) Pick text location.
+\i (00:00:11) label refdes 
+\t (00:00:11) Pick text location.
+\i (00:00:16) setwindow form.mini
+\i (00:00:16) FORM mini text_block 5 
+\i (00:00:16) setwindow pcb
+\i (00:00:16) pick grid 89.156 61.361
+\t (00:00:16) last pick:  89.156 61.361
+\t (00:00:16) Refdes of this subclass is already defined, change subclass.
+\i (00:00:17) zoom out 1 
+\i (00:00:17) setwindow pcb
+\i (00:00:17) zoom out 79.072 70.814
+\i (00:00:17) trapsize 2101
+\i (00:00:17) zoom out 1 
+\i (00:00:17) setwindow pcb
+\i (00:00:17) zoom out 114.996 70.815
+\i (00:00:17) trapsize 4202
+\i (00:00:19) pick grid 42.307 74.176
+\t (00:00:19) last pick:  42.307 74.176
+\t (00:00:19) Refdes of this subclass is already defined, change subclass.
+\i (00:00:22) setwindow form.mini
+\i (00:00:22) FORM mini subclass DISPLAY_BOTTOM 
+\i (00:00:22) setwindow pcb
+\i (00:00:22) pick grid 76.761 56.529
+\t (00:00:22) last pick:  76.761 56.529
+\t (00:00:22) Enter text string.
+\i (00:00:30) setwindow form.mini
+\i (00:00:30) FORM mini text_block 1 
+\i (00:00:35) setwindow pcb
+\i (00:00:35) pick grid 164.156 65.772
+\t (00:00:35) last pick:  164.156 65.772
+\t (00:00:35) Enter text string.
+\i (00:00:40) setwindow form.mini
+\i (00:00:40) FORM mini text_marker_size 500.000 
+\i (00:00:41) setwindow pcb
+\i (00:00:41) pick grid 128.861 70.814
+\t (00:00:41) last pick:  128.861 70.814
+\t (00:00:41) Enter text string.
+\i (00:00:44) setwindow pcb
+\i (00:00:44) zoom out 1 
+\i (00:00:44) setwindow pcb
+\i (00:00:44) zoom out 380.962 24.596
+\i (00:00:44) trapsize 8403
+\i (00:00:44) zoom out 1 
+\i (00:00:44) setwindow pcb
+\i (00:00:44) zoom out 864.156 -31.062
+\i (00:00:44) trapsize 8403
+\i (00:00:45) zoom out 1 
+\i (00:00:45) setwindow pcb
+\i (00:00:45) zoom out 870.878 -39.465
+\i (00:00:45) trapsize 8403
+\i (00:00:45) zoom out 1 
+\i (00:00:45) setwindow pcb
+\i (00:00:45) zoom out 887.685 -42.826
+\i (00:00:45) trapsize 8403
+\i (00:00:46) exit 
+\t (00:00:46)     Journal end - Wed Sep 02 19:45:26 2026

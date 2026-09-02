@@ -1,0 +1,130 @@
+FILE_TYPE = EXPANDEDPARTLIST;
+{ Using PSTWRITER 17.2.0 d001Sep-02-2026 at 17:08:48 }
+DIRECTIVES
+ PST_VERSION='PST_HDL_CENTRIC_VERSION_0';
+ ROOT_DRAWING='BUCK_MT';
+ POST_TIME='May 24 2022 13:22:03';
+ SOURCE_TOOL='CAPTURE_WRITER';
+END_DIRECTIVES;
+
+PART_NAME
+ C1 'CAP_C0402_22NF':;
+
+SECTION_NUMBER 1
+ '@BUCK_MT.BUCK1(SCH_1):INS63@BUCK.CAP.NORMAL(CHIPS)':
+ C_PATH='@buck_mt.buck1(sch_1):ins63@buck.\cap.normal\(chips)',
+ P_PATH='@buck_mt.buck1(sch_1):page1_ins63@buck.\cap.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ C2 'CAP_C0805_22UF':;
+
+SECTION_NUMBER 1
+ '@BUCK_MT.BUCK1(SCH_1):INS433@BUCK.CAP.NORMAL(CHIPS)':
+ C_PATH='@buck_mt.buck1(sch_1):ins433@buck.\cap.normal\(chips)',
+ P_PATH='@buck_mt.buck1(sch_1):page1_ins433@buck.\cap.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ C3 'CAP_C0402_0.1UF':;
+
+SECTION_NUMBER 1
+ '@BUCK_MT.BUCK1(SCH_1):INS459@BUCK.CAP.NORMAL(CHIPS)':
+ C_PATH='@buck_mt.buck1(sch_1):ins459@buck.\cap.normal\(chips)',
+ P_PATH='@buck_mt.buck1(sch_1):page1_ins459@buck.\cap.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ C4 'CAP_C0402_0.1UF':;
+
+SECTION_NUMBER 1
+ '@BUCK_MT.BUCK1(SCH_1):INS495@BUCK.CAP.NORMAL(CHIPS)':
+ C_PATH='@buck_mt.buck1(sch_1):ins495@buck.\cap.normal\(chips)',
+ P_PATH='@buck_mt.buck1(sch_1):page1_ins495@buck.\cap.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ C5 'CAP_C0805_22UF':;
+
+SECTION_NUMBER 1
+ '@BUCK_MT.BUCK1(SCH_1):INS511@BUCK.CAP.NORMAL(CHIPS)':
+ C_PATH='@buck_mt.buck1(sch_1):ins511@buck.\cap.normal\(chips)',
+ P_PATH='@buck_mt.buck1(sch_1):page1_ins511@buck.\cap.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ J1 'CONNECTOR_2P_CONNECTOR_2PIN_CON':;
+
+SECTION_NUMBER 1
+ '@BUCK_MT.BUCK1(SCH_1):INS92@BUCK.CONNECTOR_2P.NORMAL(CHIPS)':
+ C_PATH='@buck_mt.buck1(sch_1):ins92@buck.\connector_2p.normal\(chips)',
+ P_PATH='@buck_mt.buck1(sch_1):page1_ins92@buck.\connector_2p.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ J2 'CONNECTOR_2P_CONNECTOR_2PIN_CON':;
+
+SECTION_NUMBER 1
+ '@BUCK_MT.BUCK1(SCH_1):INS561@BUCK.CONNECTOR_2P.NORMAL(CHIPS)':
+ C_PATH='@buck_mt.buck1(sch_1):ins561@buck.\connector_2p.normal\(chips)',
+ P_PATH='@buck_mt.buck1(sch_1):page1_ins561@buck.\connector_2p.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ L1 'L_L0630_15UH':;
+
+SECTION_NUMBER 1
+ '@BUCK_MT.BUCK1(SCH_1):INS125@BUCK.L.NORMAL(CHIPS)':
+ C_PATH='@buck_mt.buck1(sch_1):ins125@buck.\l.normal\(chips)',
+ P_PATH='@buck_mt.buck1(sch_1):page1_ins125@buck.\l.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R1 'RES_R0402_20K':;
+
+SECTION_NUMBER 1
+ '@BUCK_MT.BUCK1(SCH_1):INS204@BUCK.RES.NORMAL(CHIPS)':
+ C_PATH='@buck_mt.buck1(sch_1):ins204@buck.\res.normal\(chips)',
+ P_PATH='@buck_mt.buck1(sch_1):page1_ins204@buck.\res.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R2 'RES_R0402_62K_1%':;
+
+SECTION_NUMBER 1
+ '@BUCK_MT.BUCK1(SCH_1):INS1039@BUCK.RES.NORMAL(CHIPS)':
+ C_PATH='@buck_mt.buck1(sch_1):ins1039@buck.\res.normal\(chips)',
+ P_PATH='@buck_mt.buck1(sch_1):page1_ins1039@buck.\res.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R3 'RES_R0402_13.7K_1%':;
+
+SECTION_NUMBER 1
+ '@BUCK_MT.BUCK1(SCH_1):INS399@BUCK.RES.NORMAL(CHIPS)':
+ C_PATH='@buck_mt.buck1(sch_1):ins399@buck.\res.normal\(chips)',
+ P_PATH='@buck_mt.buck1(sch_1):page1_ins399@buck.\res.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ U1 'MT2492_SOT23-6_MT2492':;
+
+SECTION_NUMBER 1
+ '@BUCK_MT.BUCK1(SCH_1):INS257@BUCK.MT2492.NORMAL(CHIPS)':
+ C_PATH='@buck_mt.buck1(sch_1):ins257@buck.\mt2492.normal\(chips)',
+ P_PATH='@buck_mt.buck1(sch_1):page1_ins257@buck.\mt2492.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+END.

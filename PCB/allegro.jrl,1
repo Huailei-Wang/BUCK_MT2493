@@ -1,0 +1,303 @@
+\t (00:00:01) allegro 17.2 S083 Windows SPB 64-bit Edition
+\t (00:00:01)     Journal start - Wed Sep 02 17:09:53 2026
+\t (00:00:01)         Host=°®ÔÚÐÂ¸èÄê User=27459 Pid=8700 CPUs=16
+\t (00:00:01) CmdLine= d:\cadence\spb_17.2\tools\bin\allegro.exe E:\desktop\Cadence_study\BUCK\PCB\BUCK.brd
+\t (00:00:01) 
+   (00:00:01) Loading axlcore.cxt 
+\t (00:00:04) Opening existing design...
+\i (00:00:04) QtSignal SPBFoldDockArea FoldAreaTabWidget currentChanged BUCK
+\d (00:00:04) Design opened: E:/desktop/Cadence_study/BUCK/PCB/BUCK.brd
+\i (00:00:04) trapsize 7142
+\i (00:00:04) trapsize 7344
+\i (00:00:05) trapsize 6887
+\i (00:00:05) trapsize 6887
+\i (00:00:05) generaledit 
+\i (00:00:17) zoom out 1 
+\i (00:00:17) setwindow pcb
+\i (00:00:17) zoom out 2678.376 3888.591
+\i (00:00:17) trapsize 13774
+\i (00:00:17) zoom out 1 
+\i (00:00:17) setwindow pcb
+\i (00:00:17) zoom out 2703.170 3888.591
+\i (00:00:17) trapsize 27548
+\i (00:00:17) zoom out 1 
+\i (00:00:17) setwindow pcb
+\i (00:00:17) zoom out 2038.566 3877.571
+\i (00:00:17) trapsize 55096
+\i (00:00:18) zoom in 1 
+\i (00:00:18) setwindow pcb
+\i (00:00:18) zoom in 2534.435 3823.692
+\i (00:00:18) trapsize 27548
+\i (00:00:19) roam start
+\i (00:00:19) roam y 32
+\i (00:00:19) roam x -16
+\i (00:00:19) roam y 16
+\i (00:00:19) roam x -16
+\i (00:00:19) roam y 16
+\i (00:00:19) roam x -16
+\i (00:00:19) roam y 32
+\i (00:00:19) roam end
+\i (00:00:20) zoom in 1 
+\i (00:00:20) setwindow pcb
+\i (00:00:20) zoom in 2787.879 4033.058
+\i (00:00:20) trapsize 13774
+\i (00:00:26) netin 
+\i (00:00:28) setwindow form.niparams
+\i (00:00:28) FORM niparams browse  
+\i (00:00:35) fillin "E:/desktop/Cadence_study/BUCK/SCH/allegro"
+\i (00:00:37) FORM niparams import  
+\t (00:00:37) Starting Cadence Logic Import...
+\e (00:00:37) ERROR(SPMHGE-268): netrev had errors, use Viewlog to review the log file.
+\i (00:01:12) setwindow pcb
+\i (00:01:12) setwindow text
+\i (00:01:12) close
+\i (00:01:14) setwindow form.niparams
+\i (00:01:14) FORM niparams cancel  
+\i (00:01:14) setwindow pcb
+\i (00:01:14) generaledit 
+\i (00:01:16) refresh symbol 
+\i (00:01:18) setwindow form.upd_element
+\i (00:01:18) FORM upd_element tree 'MULTISEL YES' 'Package symbols' 
+\i (00:01:18) FORM upd_element tree  'Package symbols' 
+\i (00:01:19) FORM upd_element refresh  
+\t (00:01:19) Starting Refresh Symbol...
+\w (00:01:21) WARNING(SPMHGE-269): refresh_symbol had warnings, use Viewlog to review the log file.
+\t (00:01:21) Opening existing design...
+\i (00:01:21) setwindow pcb
+\i (00:01:21) trapsize 13774
+\i (00:01:25) setwindow text
+\i (00:01:25) close
+\i (00:01:26) setwindow form.upd_element
+\i (00:01:26) FORM upd_element close  
+\i (00:01:27) setwindow pcb
+\i (00:01:27) generaledit 
+\i (00:01:27) drag_start grid 3685.950 4077.135
+\i (00:01:27) move 
+\t (00:01:27) last pick:  3570.250 3885.676
+\t (00:01:27) Moving L1 / L_L0630_15UH / L0630.
+\t (00:01:27) Pick new location for the element(s).
+\i (00:01:28) drag_stop grid 3914.601 4181.818
+\i (00:01:28) generaledit 
+\i (00:01:28) drag_start grid 3426.997 3796.143
+\i (00:01:28) move 
+\t (00:01:29) last pick:  -15213.566 -7402.455
+\t (00:01:29) Moving J1 / CONNECTOR_2P_CONNECTOR_2P_CONNE / CONNECTOR_2P.
+\t (00:01:29) Pick new location for the element(s).
+\i (00:01:29) zoom out 1 
+\i (00:01:29) setwindow pcb
+\i (00:01:29) zoom out 3347.108 3763.085
+\i (00:01:29) trapsize 27548
+\i (00:01:29) drag_stop grid 3327.824 3730.028
+\e (00:01:29) ERROR(SPMHA1-150): Symbol does not fit into the drawing ... reposition the symbol.
+\i (00:01:29) zoom out 1 
+\i (00:01:29) setwindow pcb
+\i (00:01:29) zoom out 3338.843 3801.653
+\i (00:01:29) trapsize 55096
+\i (00:01:29) zoom out 1 
+\i (00:01:30) setwindow pcb
+\i (00:01:30) zoom out 6677.686 4242.424
+\i (00:01:30) trapsize 55096
+\i (00:01:30) zoom out 1 
+\i (00:01:30) setwindow pcb
+\i (00:01:30) zoom out 6677.686 4231.405
+\i (00:01:30) trapsize 55096
+\i (00:01:30) zoom out 1 
+\i (00:01:30) setwindow pcb
+\i (00:01:30) zoom out 6710.744 4242.424
+\i (00:01:30) trapsize 55096
+\i (00:01:30) prepopup 6721.763 4253.444
+\i (00:01:31) oops 
+\i (00:01:31) generaledit 
+\i (00:01:32) zoom in 1 
+\i (00:01:32) setwindow pcb
+\i (00:01:32) zoom in 3404.959 3856.749
+\i (00:01:32) trapsize 27548
+\i (00:01:32) zoom in 1 
+\i (00:01:32) setwindow pcb
+\i (00:01:32) zoom in 2446.281 3856.750
+\i (00:01:32) trapsize 13774
+\i (00:01:32) zoom in 1 
+\i (00:01:32) setwindow pcb
+\i (00:01:32) zoom in 2705.235 3842.976
+\i (00:01:32) trapsize 6887
+\i (00:01:32) zoom in 1 
+\i (00:01:32) setwindow pcb
+\i (00:01:32) zoom in 2706.613 3829.203
+\i (00:01:32) trapsize 3444
+\i (00:01:33) drag_start grid 2621.902 3708.680
+\i (00:01:33) move 
+\t (00:01:33) last pick:  -1183.729 1442.289
+\t (00:01:33) Moving C2 / CAP_C0805_22UF / C0805.
+\t (00:01:33) Pick new location for the element(s).
+\i (00:01:33) drag_stop grid 2672.866 3893.942
+\i (00:01:33) generaledit 
+\i (00:01:33) zoom out 1 
+\i (00:01:33) setwindow pcb
+\i (00:01:33) zoom out 2701.103 3889.121
+\i (00:01:33) trapsize 6887
+\i (00:01:33) zoom out 1 
+\i (00:01:33) setwindow pcb
+\i (00:01:33) zoom out 2712.123 3878.101
+\i (00:01:33) trapsize 13774
+\i (00:01:33) zoom out 1 
+\i (00:01:33) setwindow pcb
+\i (00:01:33) zoom out 2720.387 3867.082
+\i (00:01:33) trapsize 27548
+\i (00:01:33) zoom out 1 
+\i (00:01:33) setwindow pcb
+\i (00:01:33) zoom out 2725.897 3850.553
+\i (00:01:33) trapsize 55096
+\i (00:01:33) zoom out 1 
+\i (00:01:33) setwindow pcb
+\i (00:01:33) zoom out 4484.849 4462.810
+\i (00:01:34) trapsize 55096
+\i (00:01:34) zoom out 1 
+\i (00:01:34) setwindow pcb
+\i (00:01:34) zoom out 4462.810 4451.791
+\i (00:01:34) trapsize 55096
+\i (00:01:34) prepopup 4738.292 4264.463
+\i (00:01:35) prepopup 4881.543 4661.157
+\i (00:01:36) pick grid 4661.157 4749.311
+\t (00:01:36) last pick:  4661.157 4749.311
+\i (00:01:37) undo 
+\i (00:01:37) trapsize 3444
+\i (00:01:37) generaledit 
+\i (00:01:38) pick grid 2595.731 3808.542
+\t (00:01:38) last pick:  2595.731 3808.542
+\i (00:01:38) zoom out 1 
+\i (00:01:38) setwindow pcb
+\i (00:01:38) zoom out 2467.632 3723.831
+\i (00:01:38) trapsize 6887
+\i (00:01:39) zoom out 1 
+\i (00:01:39) setwindow pcb
+\i (00:01:39) zoom out 2536.503 3730.719
+\i (00:01:39) trapsize 13774
+\i (00:01:39) zoom out 1 
+\i (00:01:39) setwindow pcb
+\i (00:01:39) zoom out 2536.503 3730.719
+\i (00:01:39) trapsize 27548
+\i (00:01:40) zoom in 1 
+\i (00:01:40) setwindow pcb
+\i (00:01:40) zoom in 2088.153 3565.429
+\i (00:01:40) trapsize 13774
+\i (00:01:40) zoom in 1 
+\i (00:01:40) setwindow pcb
+\i (00:01:40) zoom in 2347.107 3579.203
+\i (00:01:40) trapsize 6887
+\i (00:01:40) zoom in 1 
+\i (00:01:40) setwindow pcb
+\i (00:01:40) zoom in 2355.371 3580.581
+\i (00:01:40) trapsize 3444
+\i (00:01:41) drag_start grid 2440.082 3690.085
+\i (00:01:41) move 
+\t (00:01:41) last pick:  -11303.529 -4951.511
+\t (00:01:41) Moving U1 / MT2492_SOT23-6_MT2492 / SOT23-6.
+\t (00:01:41) Pick new location for the element(s).
+\i (00:01:42) drag_stop grid 2324.380 3712.124
+\e (00:01:42) ERROR(SPMHA1-150): Symbol does not fit into the drawing ... reposition the symbol.
+\i (00:01:42) zoom out 1 
+\i (00:01:42) setwindow pcb
+\i (00:01:42) zoom out 2318.870 3710.746
+\i (00:01:42) trapsize 6887
+\i (00:01:42) prepopup 2332.645 3735.540
+\i (00:01:43) oops 
+\i (00:01:43) generaledit 
+\i (00:01:44) pick grid 2232.094 3896.697
+\t (00:01:44) last pick:  2232.094 3896.697
+\i (00:01:44) undo 
+\i (00:01:44) trapsize 3444
+\i (00:01:44) generaledit 
+\i (00:01:45) zoom out 1 
+\i (00:01:45) setwindow pcb
+\i (00:01:45) zoom out 2533.058 3778.239
+\i (00:01:45) trapsize 6887
+\i (00:01:45) zoom out 1 
+\i (00:01:45) setwindow pcb
+\i (00:01:45) zoom out 2538.567 3774.108
+\i (00:01:45) trapsize 13774
+\i (00:01:45) zoom out 1 
+\i (00:01:45) setwindow pcb
+\i (00:01:45) zoom out 2541.322 3774.107
+\i (00:01:45) trapsize 27548
+\i (00:01:45) zoom out 1 
+\i (00:01:45) setwindow pcb
+\i (00:01:45) zoom out 3344.353 3774.107
+\i (00:01:45) trapsize 55096
+\i (00:01:45) zoom in 1 
+\i (00:01:45) setwindow pcb
+\i (00:01:45) zoom in 4595.041 3680.441
+\i (00:01:45) trapsize 27548
+\i (00:01:46) zoom in 1 
+\i (00:01:46) setwindow pcb
+\i (00:01:46) zoom in 3035.813 3680.441
+\i (00:01:46) trapsize 13774
+\i (00:01:46) zoom in 1 
+\i (00:01:46) setwindow pcb
+\i (00:01:46) zoom in 4090.910 3666.667
+\i (00:01:46) trapsize 6887
+\i (00:01:46) zoom in 1 
+\i (00:01:46) setwindow pcb
+\i (00:01:46) zoom in 4085.401 3666.667
+\i (00:01:46) trapsize 3444
+\i (00:01:47) drag_start grid 4126.034 3683.885
+\i (00:01:47) move 
+\t (00:01:47) last pick:  -10892.779 -5022.911
+\t (00:01:47) Moving R3 / RES_R0402_13.7K_1% / R0402.
+\t (00:01:47) Pick new location for the element(s).
+\i (00:01:47) drag_stop grid 4170.800 3697.659
+\e (00:01:47) ERROR(SPMHA1-150): Symbol does not fit into the drawing ... reposition the symbol.
+\i (00:01:48) zoom out 1 
+\i (00:01:48) setwindow pcb
+\i (00:01:48) zoom out 4159.781 3699.725
+\i (00:01:48) trapsize 6887
+\i (00:01:48) zoom out 1 
+\i (00:01:48) setwindow pcb
+\i (00:01:48) zoom out 4157.026 3698.347
+\i (00:01:48) trapsize 13774
+\i (00:01:48) zoom out 1 
+\i (00:01:48) setwindow pcb
+\i (00:01:48) zoom out 4137.742 3692.838
+\i (00:01:48) trapsize 27548
+\i (00:01:48) zoom out 1 
+\i (00:01:48) setwindow pcb
+\i (00:01:48) zoom out 4898.073 3687.329
+\i (00:01:48) trapsize 55096
+\i (00:01:48) zoom out 1 
+\i (00:01:48) setwindow pcb
+\i (00:01:48) zoom out 9630.854 4231.405
+\i (00:01:48) trapsize 55096
+\i (00:01:48) zoom out 1 
+\i (00:01:48) setwindow pcb
+\i (00:01:48) zoom out 9630.854 4231.405
+\i (00:01:48) trapsize 55096
+\i (00:01:48) zoom out 1 
+\i (00:01:48) setwindow pcb
+\i (00:01:48) zoom out 9630.854 4231.405
+\i (00:01:48) trapsize 55096
+\i (00:01:48) zoom out 1 
+\i (00:01:48) setwindow pcb
+\i (00:01:48) zoom out 9443.526 4319.559
+\i (00:01:48) trapsize 55096
+\i (00:01:48) zoom out 1 
+\i (00:01:48) setwindow pcb
+\i (00:01:48) zoom out 9443.526 4319.559
+\i (00:01:48) trapsize 55096
+\i (00:01:48) zoom out 1 
+\i (00:01:48) setwindow pcb
+\i (00:01:48) zoom out 9399.449 4242.424
+\i (00:01:48) trapsize 55096
+\i (00:01:48) zoom out 1 
+\i (00:01:48) setwindow pcb
+\i (00:01:48) zoom out 9212.121 4022.039
+\i (00:01:48) trapsize 55096
+\i (00:01:49) prepopup 7625.345 1884.298
+\i (00:01:50) oops 
+\i (00:01:50) generaledit 
+\i (00:01:50) pick grid 6865.014 3250.689
+\t (00:01:50) last pick:  6865.014 3250.689
+\i (00:01:56) pick grid 1663.912 6865.014
+\t (00:01:56) last pick:  1663.912 6865.014
+\i (00:01:59) exit 
+\e (00:01:59) Do you want to save the changes you made to E:/desktop/Cadence_study/BUCK/PCB/BUCK.brd?
+\i (00:02:00) fillin no 
+\t (00:02:00)     Journal end - Wed Sep 02 17:11:52 2026

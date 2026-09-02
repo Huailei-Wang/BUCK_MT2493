@@ -49,7 +49,7 @@
     (DRC_Run_Physical_Custom_DRC "FALSE")
     (Netlist_TAB "0")
     ("Create Allegro Netlist" "TRUE")
-    ("Allegro Netlist Directory" "allegro")
+    ("Allegro Netlist Directory" "E:\desktop\Cadence_study\BUCK\SCH\allegro")
     ("View Allegro Netlist Files" "FALSE")
     ("Allegro Netlist Create DCF File" "FALSE")
     ("Update Allegro Board" "FALSE")
@@ -107,27 +107,24 @@
   (GlobalState
     (FileView
       (Path "Design Resources")
-      (Path "Design Resources" "E:\desktop\Cadence_study\BUCK\SCH\buck_mt.dsn")
-      (Path "Design Resources" "E:\desktop\Cadence_study\BUCK\SCH\buck_mt.dsn"
-         "BUCK1")
+      (Path "Design Resources" ".\buck_mt.dsn")
+      (Path "Design Resources" ".\buck_mt.dsn" "BUCK1")
+      (Path "Design Resources" ".\buck_mt.dsn" "Design Cache")
       (Path "Design Resources" "Library")
-      (Path "Design Resources" "Library"
-         "E:\desktop\Cadence_study\BUCK\sch_lib\buck.olb")
       (Path "Outputs")
-      (Select "Design Resources"
-         "E:\desktop\Cadence_study\BUCK\SCH\buck_mt.dsn"))
+      (Select "Design Resources" ".\buck_mt.dsn"))
     (HierarchyView)
     (Doc
       (Type "COrCapturePMDoc")
       (Frame
-        (Placement "44 0 1 -1 -1 -1 -1 0 277 0 642"))
+        (Placement "44 0 1 -1 -1 -1 -1 0 250 0 858"))
       (Tab 0))
     (Doc
       (Type "COrSchematicDoc")
       (Frame
         (Placement "44 2 3 -1 -1 -8 -31 130 1408 130 549")
-        (Scroll "-126 0")
-        (Zoom "95")
+        (Scroll "236 393")
+        (Zoom "214")
         (Occurrence "/"))
       (Path "E:\DESKTOP\CADENCE_STUDY\BUCK\SCH\BUCK_MT.DSN")
       (Schematic "BUCK1")
